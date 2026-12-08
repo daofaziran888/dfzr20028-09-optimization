@@ -18,6 +18,10 @@ import * as expert from './expert'
 import * as donation from './donation'
 import * as env_data from './env_data'
 import * as exportDomain from './export'
+import * as evidence_request from './evidence_request'
+import * as photo_correction from './photo_correction'
+import * as damage_report from './damage_report'
+import * as evidence_package from './evidence_package'
 
 const DOMAINS = {
   tree,
@@ -40,6 +44,10 @@ const DOMAINS = {
   donation,
   env_data,
   export: exportDomain,
+  evidence_request,
+  photo_correction,
+  damage_report,
+  evidence_package,
 }
 
 export function domainFor(key: string) {

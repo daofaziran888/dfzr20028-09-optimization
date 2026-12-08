@@ -116,6 +116,19 @@ export function downloadEntries(key: string, filters: Record<string, string> = {
   URL.revokeObjectURL(url)
 }
 
+/** 下载影像证据取件评估产出的 CSV（完整证据包或采纳清单）。 */
+export function downloadEvidenceCsv(payload: { filename: string; content: string }): void {
+  const blob = new Blob([payload.content], { type: 'text/csv;charset=utf-8' })
+  const url = URL.createObjectURL(blob)
+  const anchor = document.createElement('a')
+  anchor.href = url
+  anchor.download = payload.filename
+  document.body.appendChild(anchor)
+  anchor.click()
+  document.body.removeChild(anchor)
+  URL.revokeObjectURL(url)
+}
+
 export function loadOverview(): OverviewResult {
   const rows = allRows()
   const modules = [...MODULE_BY_KEY.values()].map((meta) => {

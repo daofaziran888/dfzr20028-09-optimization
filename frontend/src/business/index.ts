@@ -15,3 +15,21 @@ export { checkDonationExpiry } from './donation-expiry'
 export { analyzeExpertFlow } from './expert-flow'
 export { generateDashboard } from './dashboard'
 export { getGrowthTimeline, getExportTimeline } from './timeline'
+export {
+  assessEvidenceRequest,
+  assessAllRequests,
+  evaluateSignoff,
+  classifyCorrectionTiming,
+  findOriginalPhotos,
+  parseBearings,
+  parseDownloadList,
+  exportEvidencePackage,
+  exportAdoptedFiles,
+} from './evidence-kit'
+export type {
+  EvidenceAssessment,
+  PhotoEvidence,
+  MissingBearing,
+  EvidenceZone,
+  CorrectionTiming,
+} from './evidence-kit'
